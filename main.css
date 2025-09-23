@@ -1,11 +1,63 @@
 header {
     text-align: center;
-    background-color: red ;
+    background-color: lightblue;
     color: white;
 }
 
-#customfooter{
+#customfooter {
     text-align: center;
-    background-color: blue ;
+    background-color: lightblue;
     color: black;
+}
+
+#first {
+    color: green;
+}
+
+.second {
+    color: orangered;
+}
+
+.element {
+    float: left;
+    margin-right: 20px;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.skill {
+    width: 360px;
+    background-color: aqua;
+}
+
+.project-item {
+    width: 360px;
+    background-color: orangered;
+    float: left;
+    margin-right: 20px;
+    color: white;
+}
+
+@media (max-width; 680px){
+    body{
+    background-color: lightgreen;
+    }
+.project-item {
+    background-color: purple;
+    }
+}
+@media (min-width: 650px){
+    body{
+        background-color: lightgreen;
+    }
+}
+
+@media (min-width: 650px) and (max-width:890px) {
+    body {
+        background-color: pink
+    }
 }
