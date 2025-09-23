@@ -40,6 +40,7 @@ header {
     float: left;
     margin-right: 20px;
     color: white;
+    padding: 30px;
 }
 
 @media (max-width; 680px){
@@ -59,5 +60,10 @@ header {
 @media (min-width: 650px) and (max-width:890px) {
     body {
         background-color: pink
+    }
+}
+@media (max-width:480px) {
+    .project-item{
+        width: 280px;
     }
 }
